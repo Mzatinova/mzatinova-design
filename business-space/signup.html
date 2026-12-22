@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign up · Mzatinova Business Space</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;display:grid;grid-template-columns:1fr 1.1fr;background:#faf5ea;color:#17211c;font:15px/1.55 Inter,sans-serif}
+a{color:#0f3d2e;font-weight:600;text-decoration:none}a:hover{text-decoration:underline}
+.left{display:flex;flex-direction:column;padding:28px clamp(20px,5vw,80px)}
+.top,.bot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;color:#46554c}
+.logo{display:flex;align-items:center;gap:10px;font:600 20px Fraunces,serif}
+main{width:100%;max-width:420px;margin:auto;padding:32px 0}
+h1{font:600 34px/1.2 Fraunces,serif;color:#0f3d2e;margin:24px 0 4px}
+p{color:#46554c;margin:0 0 20px}
+.step{display:flex;justify-content:space-between;font-size:13px;margin-bottom:8px}
+.bars{display:flex;gap:8px}.bars i{flex:1;height:5px;border-radius:5px;background:#e4d6b4}.bars i.on{background:#0f3d2e}
+label{display:block;font-weight:500;margin-bottom:16px}
+input,select,button{height:50px;border-radius:14px;font:inherit}
+input:not([type=checkbox]),select{display:block;width:100%;margin-top:6px;border:1px solid #e4d6b4;background:#fff;padding:0 16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.acts{display:flex;gap:12px;margin:8px 0 20px}
+button{border:2px solid #0f3d2e;cursor:pointer;font-weight:600}
+.main{flex:1;background:#0f3d2e;color:#faf5ea}.back{width:54px;background:none;color:#0f3d2e}
+.who{padding:12px 16px;border:1px solid #e4d6b4;border-radius:14px;background:#fff;margin-bottom:18px;overflow-wrap:anywhere}
+ul{display:grid;grid-template-columns:1fr 1fr;gap:4px;list-style:none;padding:0;margin:-6px 0 16px;font-size:13px;color:#46554c}
+li::before{content:"○ "}li.ok{color:#0f3d2e;font-weight:600}li.ok::before{content:"● "}
+.show,.agree{display:flex;gap:10px;align-items:flex-start;font-size:13px}
+input[type=checkbox]{width:18px;height:18px;margin:1px 0;accent-color:#0f3d2e}
+#msg{min-height:20px;color:#8a3b12;margin-bottom:8px}
+:focus-visible{outline:2px solid #8a5f0f;outline-offset:2px}
+.right{margin:16px;border-radius:28px;background:#0f3d2e;color:#faf5ea;display:grid;place-items:center;padding:40px}
+.panel{max-width:400px}
+.panel h2{font:600 36px/1.2 Fraunces,serif;margin:0 0 16px}.panel p{color:#e8e1cf}
+.tip{background:#e3b04b;color:#17211c;border-radius:20px;padding:22px;font-weight:600;margin-top:28px}
+@media(max-width:900px){body{grid-template-columns:1fr}.right{display:none}}
+</style>
+</head>
+<body>
+<div class="left">
+  <div class="top">
+<a class="logo" href="index.html">
+      <img src="mzatinova-logo.png" alt="Mzatinova" width="34" height="34" style="border-radius:10px;object-fit:contain">
+      Business Space
+    </a>
+    <span>Need help? <a href="mailto:hello@mzatinova.com">Contact support</a></span>
+  </div>
+  <main>
+  <p><a href="index.html">← Back to home</a></p>
+<div class="step"><span id="num">Step 1 of 3</span><span id="name">Your details</span></div>
+    <div class="bars"><i class="on"></i><i></i><i></i></div>
+    <h1 id="title">Create your account</h1>
+    <p id="sub">Start with a few basics.</p>
+    <div class="who" id="who" hidden></div>
+    <form id="f">
+      <fieldset style="border:0;padding:0;margin:0">
+        <div class="two">
+          <label>First name<input id="first" autocomplete="given-name" required></label>
+          <label>Last name<input id="last" autocomplete="family-name" required></label>
+        </div>
+        <label>Email<input id="email" type="email" autocomplete="email" placeholder="you@company.com" required></label>
+      </fieldset>
+      <fieldset style="border:0;padding:0;margin:0" hidden disabled>
+        <label>Business name<input autocomplete="organization" required></label>
+        <label>Country<select required><option value="">Choose a country</option><option>Malawi</option><option>Mozambique</option><option>South Africa</option><option>Tanzania</option><option>Zambia</option><option>Zimbabwe</option><option>Other</option></select></label>
+        <label>Business phone<input type="tel" autocomplete="tel" placeholder="+265 ..." required></label>
+      </fieldset>
+      <fieldset style="border:0;padding:0;margin:0" hidden disabled>
+        <label>Password<input id="pw" type="password" autocomplete="new-password" required></label>
+        <ul><li>8+ characters</li><li>A number</li><li>Upper and lowercase</li><li>A symbol</li></ul>
+        <label>Confirm password<input id="pw2" type="password" autocomplete="new-password" required></label>
+        <label class="show"><input type="checkbox" id="see">Show passwords</label>
+        <label class="agree"><input type="checkbox" required><span>I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</span></label>
+      </fieldset>
+      <div id="msg" role="status"></div>
+      <div class="acts">
+        <button type="button" class="back" id="back" aria-label="Go back" hidden>←</button>
+        <button class="main" id="next">Continue</button>
+      </div>
+    </form>
+    <p style="text-align:center">Already have an account? <a href="login.html">Log in</a></p>
+  </main>
+  <div class="bot"><span>© 2026 Mzatinova Limited</span><span><a href="#">Privacy</a> &nbsp; <a href="#">Terms</a></span></div>
+</div>
+<aside class="right">
+  <div class="panel">
+    <h2>One account for your whole business.</h2>
+    <p>Subscribe to services, manage your team and view your bills in one place.</p>
+    <div class="tip" id="tip">Hello! Tell us who you are.</div>
+  </div>
+</aside>
+<script>
+const $=id=>document.getElementById(id),sets=document.querySelectorAll("fieldset"),bars=document.querySelectorAll(".bars i");
+const info=[["Your details","Create your account","Start with a few basics.","Hello! Tell us who you are."],
+["Business","About your business","Tell us where you work from.","Next, let’s get to know your business."],
+["Security","Secure your account","Choose a strong password.","Keep your password private. Don’t share it with anyone."]];
+const rules=[v=>v.length>=8,v=>/\d/.test(v),v=>/[a-z]/.test(v)&&/[A-Z]/.test(v),v=>/[^A-Za-z0-9]/.test(v)];
+let s=0;
+function show(){
+  sets.forEach((f,i)=>{f.hidden=f.disabled=i!==s});
+  bars.forEach((b,i)=>b.classList.toggle("on",i<=s));
+  $("num").textContent="Step "+(s+1)+" of 3";
+  [$("name").textContent,$("title").textContent,$("sub").textContent,$("tip").textContent]=info[s];
+  $("back").hidden=!s;$("who").hidden=!s;
+  $("who").textContent=$("first").value+" "+$("last").value+" · "+$("email").value;
+  $("next").textContent=s===2?"Create account":"Continue";
+  $("msg").textContent="";
+}
+$("back").onclick=()=>{s--;show()};
+$("pw").oninput=()=>document.querySelectorAll("li").forEach((li,i)=>li.classList.toggle("ok",rules[i]($("pw").value)));
+$("see").onchange=e=>$("pw").type=$("pw2").type=e.target.checked?"text":"password";
+$("f").onsubmit=e=>{
+  e.preventDefault();
+  if(s<2){s++;show();return}
+  if(!rules.every(r=>r($("pw").value))){$("msg").textContent="Your password needs all four items listed.";return}
+  if($("pw").value!==$("pw2").value){$("msg").textContent="The passwords don’t match.";return}
+  // Send the details to your real sign-up service here
+  $("msg").textContent="Sign-up is not connected yet, so no account was created.";
+};
+</script>
+</body>
+</html>

@@ -6,7 +6,7 @@
 <title>Mzatinova</title>
 <meta name="description" content="Mzatinova builds infrastructure, platforms, AI, software and security.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap">
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;background:#060A12}
@@ -218,7 +218,166 @@ button.t:hover,a.t:hover{background:#fff;border-color:#0E7490}
 .ft,.ftb{border-color:#D5DCE8}
 .ftg a:not(.logo),.soc a,.ftb{color:#4A5875}
 .ftg a:not(.logo):hover,.soc a:hover{color:#0E7490}
+/* ===== BUSINESS SPACE THEME ===== */
+body,.pg{background:#faf5ea}
+.pg{color:#17211c}
+.h,.logo,.fh{font-family:Fraunces,serif;color:#0f3d2e;letter-spacing:0}
+.h{font-weight:600}
+.k{font-family:Inter,sans-serif;font-weight:600;color:#8a5f0f}
+.d,.pd,.fld,.lead{color:#46554c}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline-color:#8a5f0f}
+
+/* top bar, header, menu */
+.tb{background:#0f3d2e}.tb a{color:#faf5ea}.tb a:hover{color:#e3b04b}
+header.sc{background:rgba(250,245,234,.95);border-color:#e4d6b4}
+.links,.mb,.links.open,.menu{background:#fff;border-color:#e4d6b4;color:#0f3d2e}
+.links a{color:#17211c}
+.links a:hover,.links a.on,.links a:hover:not(.on){background:#f3ead3;color:#0f3d2e}
+@media(min-width:901px){.links a.on{background:transparent}}
+.pill{background:rgba(227,176,75,.25);border-color:#e3b04b;box-shadow:none}
+.pill::after{background:#e3b04b;box-shadow:none}
+.menu a,.menu a:hover{color:#0f3d2e}
+.menu a:hover,.menu a:focus-visible{background:#fff;color:#8a5f0f;box-shadow:inset 3px 0 0 #e3b04b}
+.menu{background:#f3ead3;top:100%;padding-top:40px;border-bottom:3px solid #e3b04b;box-shadow:0 30px 60px rgba(15,61,46,.15)}
+.menu a{color:#0f3d2e}
+
+/* buttons */
+.b1,.b1:hover{background:#0f3d2e;color:#faf5ea}
+.b2,.b2:hover{color:#0f3d2e;border:2px solid #0f3d2e}
+
+/* hero */
+.hero h1,.hero h1 span{color:#8a5f0f!important}
+.hero h1::after{content:"";display:block;width:72px;height:5px;border-radius:9px;background:#e3b04b;margin-top:18px}
+.hero svg circle[stroke="#1E2A47"],.hero svg .orb2 circle{stroke:#c9b98e}
+.hero svg .orb>g:first-child path{stroke:#e4d6b4}
+.hero svg circle[fill="#0D1528"]{fill:#fff;stroke:#0f3d2e}
+.hero svg .ccw g{stroke:#0f3d2e}
+.hero svg text{fill:#46554c}
+
+/* cards */
+.t,.ptile,dialog{background:#fff;border-color:#e4d6b4;color:#17211c;border-radius:20px}
+button.t:hover,a.t:hover,.ptile:hover{background:#fff;border-color:#e3b04b}
+#platforms{background:#fff!important}
+.ptile{--c:#e3b04b!important}
+.viz{background:#f3ead3}
+.viz svg{stroke:#0f3d2e}
+.ic{background:#0f3d2e!important}
+.ic svg[stroke]{stroke:#e3b04b}
+.num{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#0f3d2e;color:#e3b04b;font-family:Inter,sans-serif;font-weight:600}
+.k,.go,[style*="color:#22D3EE"],[style*="color:#7DE3F4"],[style*="color:#B9A5FF"],[style*="color:#FB923C"],[style*="color:#FDBA74"],[style*="color:#6EE7B7"],[style*="color:#BEF264"],[style*="color:#FCD34D"],[style*="color:#93C5FD"]{color:#8a5f0f!important}
+
+/* Business Space card: green band */
+#business{background:#0f3d2e!important;border-color:#0f3d2e}
+#business .h,#business .d{color:#faf5ea}
+#business .h{color:#e3b04b}
+#business .go{color:#e3b04b!important}
+#business .num{background:#e3b04b;color:#0f3d2e}
+#business .ic{background:#faf5ea1f!important}
+.bars i{background:#e3b04b!important}
+
+/* AI, software and security graphics */
+.nn path{stroke:#e4d6b4}
+.nn .sg,.nn .sg.h2{stroke:#8a5f0f}
+.nn circle{fill:#0f3d2e}
+.gr i{background:#0f3d2e!important}
+.gr i:nth-child(odd){background:#e3b04b!important}
+#security svg[viewBox="0 0 120 120"] circle{stroke:#e4d6b4}
+#security svg[viewBox="0 0 120 120"] path{fill:rgba(227,176,75,.3)}
+#security svg[viewBox="0 0 120 120"] path+path{fill:none;stroke:#8a5f0f}
+
+/* contact: gold block */
+.contact{background:#fff;border:1px solid #e4d6b4;border-top:5px solid #e3b04b;border-radius:32px;color:#46554c}
+.contact .h{color:#0f3d2e!important}
+.contact .k{color:#8a5f0f!important}
+.contact .d,.contact .fld{color:#46554c!important}
+.contact .inp{background:#faf5ea}
+.contact .b1,.contact .b1:hover{background:#e3b04b;color:#0f3d2e}
+.inp{background:#fff;color:#17211c;border-color:#e4d6b4}
+.toast{background:#0f3d2e;border-color:#e3b04b}
+.x{color:#0f3d2e;border-color:#e4d6b4}
+#dv{color:#0f3d2e}
+.chips li,.note{background:#faf5ea;border-color:#e4d6b4;color:#17211c}
+
+/* footer: dark green */
+.ft{background:#0a2e22;border:0;margin:0 -24px;padding:56px 24px 0}
+@media(max-width:520px){.ft{margin:0 -20px;padding:56px 20px 0}}
+.ft .logo{color:#faf5ea}
+.ft .fh{color:#e3b04b}
+.ft .ftg a:not(.logo),.ft .soc a,.ft .ftb{color:#e8e1cf}
+.ft .ftg a:not(.logo):hover,.ft .soc a:hover{color:#e3b04b}
+.ft .ftb{border-color:#2b5445}
+/* ===== DISTINCT COLOURS ===== */
+/* hero word "systems" */
+.hero h1 span{color:#0f766e!important}
+
+/* Build, Run, Protect (and EduSpace's Visit) */
+[style*="color:#22D3EE"]{color:#0f766e!important}
+[style*="color:#B9A5FF"]{color:#6b4a8a!important}
+[style*="color:#FB923C"]{color:#b4532a!important}
+
+/* other platform Visit links */
+[style*="color:#6EE7B7"]{color:#1f7a4d!important}
+[style*="color:#BEF264"]{color:#5e7a1e!important}
+[style*="color:#7DE3F4"]{color:#0f766e!important}
+[style*="color:#FCD34D"]{color:#92600a!important}
+[style*="color:#93C5FD"]{color:#2c5282!important}
+[style*="color:#FDBA74"]{color:#b4532a!important}
+
+/* platform tiles */
+.ptile[data-platform="eduspace"]{--c:#6b4a8a!important}
+.ptile[data-platform="healthspace"]{--c:#1f7a4d!important}
+.ptile[data-platform="agrispace"]{--c:#5e7a1e!important}
+.ptile[data-platform="cloudspace"]{--c:#0f766e!important}
+.ptile[data-platform="tradespace"]{--c:#b7791f!important}
+.ptile[data-platform="govspace"]{--c:#2c5282!important}
+.ptile[data-platform="socialspace"]{--c:#b4532a!important}
+.viz svg{stroke:var(--c)}
+.viz i{opacity:.4}
+.ptile:hover{border-color:var(--c)}
+
+/* hero circles and their icons */
+.hero svg circle[stroke="#22D3EE"]{stroke:#0f766e}
+.hero svg circle[stroke="#8B5CF6"]{stroke:#6b4a8a}
+.hero svg circle[stroke="#B9A5FF"]{stroke:#4c51a8}
+.hero svg circle[stroke="#34D399"]{stroke:#1f7a4d}
+.hero svg circle[stroke="#FB923C"]{stroke:#b4532a}
+.hero svg .ccw g[stroke="#22D3EE"]{stroke:#0f766e}
+.hero svg .ccw g[stroke="#8B5CF6"]{stroke:#6b4a8a}
+.hero svg .ccw g[stroke="#B9A5FF"]{stroke:#4c51a8}
+.hero svg .ccw g[stroke="#34D399"]{stroke:#1f7a4d}
+.hero svg .ccw g[stroke="#FB923C"]{stroke:#b4532a}
+.hero svg .ccw g[stroke]{stroke-width:2.2}
+
+/* section icons, numbers and links */
+#platforms .ic,#platforms .num{background:#6b4a8a!important;color:#fff}
+#ai .ic,#ai .num{background:#4c51a8!important;color:#fff}
+#software .ic,#software .num{background:#1f7a4d!important;color:#fff}
+#security .ic,#security .num{background:#b4532a!important;color:#fff}
+#platforms .ic svg[stroke],#ai .ic svg[stroke],#software .ic svg[stroke],#security .ic svg[stroke]{stroke:#fff}
+#ai .go{color:#4c51a8!important}
+#software .go{color:#1f7a4d!important}
+#security .go{color:#b4532a!important}
+
+/* AI dots and signals */
+.nn .l1 circle{fill:#6b4a8a}
+.nn .l2 circle{fill:#4c51a8}
+.nn .l3 circle{fill:#0f766e}
+.nn .sg{stroke:#6b4a8a}
+.nn .sg.h2{stroke:#0f766e}
+
+/* software bars */
+.gr i:nth-child(1){background:#1f7a4d!important}
+.gr i:nth-child(2),.gr i:nth-child(4){background:#e4d6b4!important}
+.gr i:nth-child(3){background:#6b4a8a!important}
+
+/* security radar */
+#security svg[viewBox="0 0 120 120"] path{fill:rgba(180,83,42,.25)}
+#security svg[viewBox="0 0 120 120"] path+path{fill:none;stroke:#b4532a}
+
+/* Business Space bars: two colours */
+.bars i[style*="#8B5CF6"]{background:#5fb8a8!important}
 /* @media(max-width:520px){.nav .b1{display:none}} */
+.hero svg .orb2 circle{stroke:#b8a274;stroke-width:1.5;stroke-linecap:round;opacity:.7}
 </style>
 </head>
 <body>
@@ -387,7 +546,7 @@ $$("a[data-ex]").forEach(a=>a.addEventListener("click",e=>{const k=a.dataset.ex;
 (function(){
   const s=document.getElementById("light"), b=document.getElementById("tg");
   function set(on){s.media=on?"all":"not all";b.textContent=on?"☾":"☀";}
-  try{set(localStorage.getItem("theme")==="light");}catch(e){}
+try{set(localStorage.getItem("theme")!=="dark");}catch(e){set(true);}
   b.onclick=function(){
     const on=s.media==="not all";
     set(on);
