@@ -324,7 +324,7 @@ button.t:hover,a.t:hover{background:#fff;border-color:#0E7490}
 <div class="ftb">&copy; 2026 Mzatinova Limited. All rights reserved.</div>
 </footer>
 </main></div>
-<dialog id="dg" aria-labelledby="dt"><button class="x" id="dx" aria-label="Close">&times;</button><div class="k">What we do</div><h3 class="h" id="dt" style="font-size:36px;margin-top:10px"></h3><p class="d" id="dd"></p><ul class="chips" id="dl"></ul><div class="note" id="dn" hidden></div><div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn b1" href="#contact" id="dc">Talk to our team</a><button class="btn b2" id="dcl">Close</button></div></dialog>
+<dialog id="dg" aria-labelledby="dt"><button class="x" id="dx" aria-label="Close">&times;</button><div class="k">What we do</div><h3 class="h" id="dt" style="font-size:36px;margin-top:10px"></h3><p class="d" id="dd"></p><ul class="chips" id="dl"></ul><div class="note" id="dn" hidden></div><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><a class="btn b1" href="#contact" id="dc">Talk to our team</a><button class="btn b2" id="dv">Visit &rarr;</button><button class="btn b2" id="dcl">Close</button></div></dialog>
 <div class="toast" id="ts" role="status"></div>
 <script>
 // ---- Set each platform's real home page address here ----
@@ -335,7 +335,9 @@ const hd=$("#hd");addEventListener("scroll",()=>hd.classList.toggle("sc",scrollY
 const mb=$("#mb"),nl=$("#nl");
 mb.onclick=()=>{const o=nl.classList.toggle("open");mb.setAttribute("aria-expanded",o);mb.innerHTML=o?"&times;":"&#9776;"};
 const dg=$("#dg");
-function openD(k){const d=DATA[k];$("#dt").textContent=d.title;$("#dd").textContent=d.desc;$("#dl").innerHTML=d.items.map(i=>"<li>"+i+"</li>").join("");const n=$("#dn");n.hidden=!d.note;n.textContent=d.note||"";dg.showModal()}
+const BUSINESS_LINK="";
+$("#dv").onclick=()=>{if(BUSINESS_LINK){location.href=BUSINESS_LINK}else{dg.close();toast("Business Space link is not set yet.")}};
+function openD(k){$("#dv").style.display=k==="business"?"":"none";const d=DATA[k];$("#dt").textContent=d.title;$("#dd").textContent=d.desc;$("#dl").innerHTML=d.items.map(i=>"<li>"+i+"</li>").join("");const n=$("#dn");n.hidden=!d.note;n.textContent=d.note||"";dg.showModal()}
 $$("[data-open]").forEach(el=>el.addEventListener("click",e=>{e.preventDefault();nl.classList.remove("open");openD(el.dataset.open)}));
 $("#dx").onclick=$("#dcl").onclick=()=>dg.close();
 $("#dc").onclick=()=>dg.close();
