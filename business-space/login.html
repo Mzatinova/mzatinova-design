@@ -80,7 +80,7 @@ input{border:1px solid #e4d6b4;background:#fff;padding:0 16px;margin-bottom:20px
 const $=id=>document.getElementById(id);
 $("eye").onclick=()=>{const hide=$("pw").type==="text";$("pw").type=hide?"password":"text";$("eye").textContent=hide?"Show":"Hide"};
 // Connect your real sign-in service here
-$("f").onsubmit=e=>{e.preventDefault();$("msg").textContent="Sign-in is not connected yet."};
+$("f").onsubmit=e=>{e.preventDefault();window.location.href="dashboard.html"};
 $("key").onclick=()=>$("msg").textContent="Passkey sign-in is not connected yet.";
 </script>
 </body>
