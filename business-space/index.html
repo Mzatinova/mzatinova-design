@@ -208,11 +208,16 @@ nav a[aria-expanded="true"] i{transform:rotate(225deg)}
 @media(max-width:900px){
   .mm{display:block}
   .right{margin-left:auto}
-  .mm summary{list-style:none;cursor:pointer;width:44px;height:44px;line-height:42px;text-align:center;font-size:20px;border:1px solid var(--line);border-radius:50%;background:#fff}
+  .mm summary{list-style:none;cursor:pointer}
   .mm summary::-webkit-details-marker{display:none}
-  .mm>div{position:absolute;left:0;right:0;top:100%;max-height:75vh;overflow:auto;padding:12px 24px 24px;background:#f3ead3;border-bottom:3px solid var(--gold)}
-  .mm a{display:block;padding:10px 0;font-size:17px;color:var(--green)}
-  .mm b{display:block;margin-top:14px;color:#8a5f0f}
+  .mm>summary{width:44px;height:44px;line-height:42px;text-align:center;font-size:20px;border:1px solid var(--line);border-radius:50%;background:#fff}
+  .mm>summary::before{content:"\2630"}
+  .mm[open]>summary::before{content:"\2715"}
+  .mm>div{position:absolute;left:0;right:0;top:100%;max-height:75vh;overflow:auto;padding:8px 24px 24px;background:#f3ead3;border-bottom:3px solid var(--gold)}
+  .mm .sub summary,.mm a.top{display:flex;justify-content:space-between;align-items:center;padding:14px 0;font-size:17px;font-weight:600;color:var(--green);border-bottom:1px solid var(--line)}
+  .mm .sub i{width:8px;height:8px;margin-right:4px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .mm .sub[open] i{transform:rotate(225deg)}
+  .mm .sub a{display:block;padding:10px 0 10px 16px;font-size:16px;color:var(--green)}
 }
 @media(max-width:600px){header .right{display:none}}
 </style>
@@ -227,23 +232,41 @@ nav a[aria-expanded="true"] i{transform:rotate(225deg)}
 <nav><a href="#" data-m="m-services">Services<i></i></a><a href="#" data-m="m-platforms">Platforms<i></i></a><a href="#developers" data-m="m-developers">Developers<i></i></a><a href="#">Pricing</a></nav>
   <div class="right"><a href="login.html">Log in</a><a class="btn" href="signup.html">Get started</a></div>
   <details class="mm">
-    <summary aria-label="Menu">&#9776;</summary>
+    <summary aria-label="Menu"></summary>
     <div>
-      <a href="login.html">Log in</a>
-      <a href="signup.html">Get started</a>
-      <b>Explore</b>
-      <a href="#products">Services</a>
-      <a href="#developers">Developers</a>
-      <a href="#">Pricing</a>
-      <b>Platforms</b>
-      <a href="#">EduSpace</a>
-      <a href="#">HealthSpace</a>
-      <a href="#">AgriSpace</a>
-      <a href="#">CloudSpace</a>
-      <a href="#">TradeSpace</a>
-      <a href="#">GovSpace</a>
-      <a href="#">SocialSpace</a>
+      <details class="sub" name="mm-sub">
+        <summary>Services<i></i></summary>
+        <a href="#products">Infrastructure Services</a>
+        <a href="#products">Platforms &amp; Products</a>
+        <a href="#products">AI &amp; Research</a>
+        <a href="#products">Software Development</a>
+        <a href="#products">Security &amp; Cybersecurity</a>
+        <a href="#products">Account &amp; Billing</a>
+      </details>
+      <details class="sub" name="mm-sub">
+        <summary>Platforms<i></i></summary>
+        <a href="#">EduSpace</a>
+        <a href="#">HealthSpace</a>
+        <a href="#">AgriSpace</a>
+        <a href="#">CloudSpace</a>
+        <a href="#">TradeSpace</a>
+        <a href="#">GovSpace</a>
+        <a href="#">SocialSpace</a>
+      </details>
+      <details class="sub" name="mm-sub">
+        <summary>Developers<i></i></summary>
+        <a href="#developers">Documentation</a>
+        <a href="#">API Reference</a>
+        <a href="#">API Keys</a>
+        <a href="#">SDKs</a>
+        <a href="#">Service Status</a>
+        <a href="#">Developer Support</a>
+      </details>
+      <a class="top" href="#">Pricing</a>
+      <a class="top" href="login.html">Log in</a>
+      <a class="top" href="signup.html">Get started</a>
     </div>
+  </details>
   </details>
 </div>
 <div class="dm" id="m-services">
