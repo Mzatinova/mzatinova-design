@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My platforms | Mzatinova Business Space</title>
+<link rel="icon" type="image/png" href="mzatinova-logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--green:#0f3d2e;--deep:#0a2e22;--gold:#e3b04b;--cream:#faf5ea;--line:#e4d6b4;--ink:#17211c;--mut:#46554c}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.55 Inter,sans-serif}
+a{color:inherit;text-decoration:none}
+h1,h2,.logo{font-family:Fraunces,serif;color:var(--green);line-height:1.2;margin:0}
+.side{position:fixed;inset:0 auto 0 0;width:250px;background:var(--deep);color:#e8e1cf;padding:18px 14px;overflow-y:auto;z-index:30;transition:transform .25s}
+.logo{display:flex;align-items:center;gap:10px;font-size:20px}
+.side .logo{color:var(--cream);padding:0 8px 18px}
+.logo img{border-radius:8px;object-fit:contain}
+.side a:not(.logo){display:block;padding:10px 12px;border-radius:10px;margin-bottom:2px}
+.side a:not(.logo):hover{background:#ffffff14}
+.side a.on{background:var(--gold);color:var(--ink);font-weight:600}
+.main{margin-left:250px}
+header{position:sticky;top:0;z-index:20;height:68px;display:flex;align-items:center;gap:12px;padding:0 28px;background:var(--cream);border-bottom:1px solid var(--line)}
+#mb{display:none}
+.ib{width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:#fff;font-size:18px;cursor:pointer;color:var(--green)}
+header input{flex:1;max-width:360px;min-width:0;height:42px;border:1px solid var(--line);border-radius:99px;padding:0 18px;font:inherit;background:#fff}
+.user{margin-left:auto;position:relative}
+.user summary{list-style:none;width:42px;height:42px;border-radius:50%;background:var(--green);color:var(--gold);display:grid;place-items:center;font-weight:600;cursor:pointer}
+.user summary::-webkit-details-marker{display:none}
+.user div{position:absolute;right:0;top:50px;width:180px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px}
+.user a{display:block;padding:8px 12px}
+main{padding:28px;max-width:1100px}
+h1{font-size:30px}
+h2{font-size:20px;margin-bottom:8px}
+.lead{color:var(--mut);margin:6px 0 24px}
+.box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.box+.box{margin-top:20px}
+.kr{display:flex;flex-wrap:wrap;gap:10px}
+.kr input,.kr select{height:42px;border:1px solid var(--line);border-radius:10px;padding:0 14px;font:inherit;background:#fff}
+.kr input{flex:1;min-width:200px}
+.btn{background:var(--green);color:var(--cream);border:0;border-radius:99px;padding:9px 18px;font:600 14px Inter,sans-serif;white-space:nowrap;cursor:pointer}
+.btn.line{background:none;color:var(--green);border:1px solid var(--line)}
+.row{display:flex;align-items:center;gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.av{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:var(--gold);font-weight:600}
+.who{flex:1;min-width:0;overflow-wrap:anywhere}
+.who span,.roles span{display:block;color:var(--mut);font-size:14px}
+.tag{border:1px solid var(--gold);border-radius:99px;padding:3px 12px;font-size:13px;font-weight:600}
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+#msg{min-height:22px;margin:10px 0 0;color:#8a3b12}
+:focus-visible{outline:2px solid #8a5f0f;outline-offset:2px}
+.shade{display:none;position:fixed;inset:68px 0 0;background:#0006;z-index:25}
+@media(max-width:900px){
+  .side{top:68px;transform:translateX(-100%)}
+  .open .side{transform:none}
+  .open .shade{display:block}
+  .side .logo{display:none}
+  .main{margin:0}
+  header{padding:0 16px}
+  #mb{display:block;flex:none}
+  main{padding:20px 16px}
+  .roles{grid-template-columns:1fr}
+  .row{flex-wrap:wrap}
+}
+.row .btn{text-align:center}
+.kr textarea{flex-basis:100%;min-height:100px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font:inherit}
+</style>
+</head>
+<body>
+
+<aside class="side" id="side">
+  <a class="logo" href="dashboard.html"><img src="mzatinova-logo.png" alt="" width="34" height="34">Business Space</a>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="my-services.html">My services</a>
+  <a href="api-keys.html">API Keys</a>
+  <a href="billing.html">Billing</a>
+  <a href="teams.html">Teams</a>
+  <a href="support.html">Support</a>
+</aside>
+<div class="shade" id="shade"></div>
+
+<div class="main">
+  <header>
+    <button class="ib" id="mb" aria-label="Menu" aria-expanded="false">&#9776;</button>
+    <input type="search" placeholder="Search services" aria-label="Search services">
+    <details class="user">
+      <summary aria-label="Account">M</summary>
+      <div><a href="profile.html">My profile</a><a href="settings.html">Settings</a><a href="index.html">Log out</a></div>
+    </details>
+  </header>
+
+  <main>
+    <h1>My platforms</h1>
+    <p class="lead">Manage your plans and open the platforms you use.</p>
+    <section class="box">
+      <h2>Subscribed</h2>
+      <div class="row"><div class="who">EduSpace<span>School plan, 25 users, renews 1 February 2027 (example)</span></div><span class="tag">Active</span><button type="button" class="btn">Open</button></div>
+    </section>
+    <section class="box">
+      <h2>More platforms</h2>
+      <div class="row"><div class="who">HealthSpace<span>Care, closer to everyone</span></div><button type="button" class="btn line">View plans</button></div>
+<div class="row"><div class="who">AgriSpace<span>Smarter farming, together</span></div><button type="button" class="btn line">View plans</button></div>
+<div class="row"><div class="who">CloudSpace<span>Cloud power for builders</span></div><button type="button" class="btn line">View plans</button></div>
+<div class="row"><div class="who">TradeSpace<span>Buy, sell and trade online</span></div><button type="button" class="btn line">View plans</button></div>
+<div class="row"><div class="who">GovSpace<span>Digital public services</span></div><button type="button" class="btn line">View plans</button></div>
+<div class="row"><div class="who">SocialSpace<span>Where communities connect</span></div><button type="button" class="btn line">View plans</button></div>
+    </section>
+  </main>
+</div>
+
+<script>
+const mb=document.getElementById("mb");
+function menu(open){
+  document.body.classList.toggle("open",open);
+  mb.innerHTML=open?"&#10005;":"&#9776;";
+  mb.setAttribute("aria-expanded",open);
+}
+mb.onclick=()=>menu(!document.body.classList.contains("open"));
+document.getElementById("shade").onclick=()=>menu(false);
+document.querySelectorAll(".side a").forEach(a=>a.addEventListener("click",()=>menu(false)));
+</script>
+<script src="header.js"></script>
+<script src="sidebar.js"></script>
+</body>
+</html>

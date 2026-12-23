@@ -95,7 +95,7 @@ h2{font-size:20px;margin-bottom:8px}
       <h2>Invite a team member</h2>
       <div class="kr">
         <input id="em" type="email" required placeholder="name@company.com" aria-label="Email">
-        <select id="role" aria-label="Role"><option>Member</option><option>Admin</option><option>Billing</option></select>
+    <select id="role" aria-label="Role"><option>Developer</option><option>Platform manager</option><option>Project manager</option><option>Billing</option><option>Admin</option></select>
         <button class="btn">Send invite</button>
       </div>
       <p id="msg" role="status"></p>
@@ -111,9 +111,11 @@ h2{font-size:20px;margin-bottom:8px}
     <section class="box">
       <h2>What each role can do</h2>
       <div class="roles">
-        <div><b>Admin</b><span>Manage services, API keys and team members.</span></div>
-        <div><b>Member</b><span>Use services and view activity.</span></div>
-        <div><b>Billing</b><span>View invoices and manage payment methods.</span></div>
+<div><b>Admin</b><span>Manage everything, including the team.</span></div>
+        <div><b>Developer</b><span>Manage developer services and API keys.</span></div>
+        <div><b>Platform manager</b><span>Manage platform plans and users.</span></div>
+        <div><b>Project manager</b><span>Send requests and follow projects.</span></div>
+        <div><b>Billing</b><span>View invoices and manage payments.</span></div>
       </div>
     </section>
   </main>
@@ -147,5 +149,6 @@ $("inv").addEventListener("submit",e=>{
 });
 </script>
 <script src="header.js"></script>
+<script src="sidebar.js"></script>
 </body>
 </html>

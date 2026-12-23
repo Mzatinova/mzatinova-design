@@ -87,6 +87,12 @@ h2{font-size:20px;margin-bottom:8px}
       <div><b>MK 0</b>Amount due</div>
       <div><b>None</b>Next payment date</div>
     </div>
+  <section class="box" style="margin-top:20px">
+      <h2>This month’s charges</h2>
+      <div class="row"><div>Developer services<span>Payments, SMS, email, database and storage</span></div><b>MK 0</b></div>
+      <div class="row"><div>Platforms<span>EduSpace and other subscriptions</span></div><b>MK 0</b></div>
+      <div class="row"><div>Projects<span>Software, security and AI work</span></div><b>MK 0</b></div>
+    </section>
     <section class="box" style="margin-top:20px">
       <h2>Payment methods</h2>
       <div class="row"><div>Airtel Money<span>Pay from your Airtel number</span></div><a class="btn" href="#">Add</a></div>
@@ -95,7 +101,7 @@ h2{font-size:20px;margin-bottom:8px}
     </section>
     <section class="box" style="margin-top:20px">
       <h2>Invoices</h2>
-      <p class="lead">No invoices yet. They will appear here after your first subscription.</p>
+      <div class="row"><div>INV-0001<span>1 December 2026, example</span></div><div>MK 0<span>Paid</span></div><a class="btn" href="#">Download</a></div>
     </section>
   </main>
 </div>
@@ -112,5 +118,6 @@ document.getElementById("shade").onclick=()=>menu(false);
 document.querySelectorAll(".side a").forEach(a=>a.addEventListener("click",()=>menu(false)));
 </script>
 <script src="header.js"></script>
+<script src="sidebar.js"></script>
 </body>
 </html>
