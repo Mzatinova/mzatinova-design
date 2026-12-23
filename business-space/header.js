@@ -15,7 +15,7 @@ css.textContent=`
 .dot{width:10px;height:10px;border-radius:50%;background:#f66}
 .acct{position:relative}
 .acct summary{list-style:none;cursor:pointer}.acct summary::-webkit-details-marker{display:none}
-.wm{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#0f3d2e;color:#e3b04b;font-weight:600}
+.wm{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#0f8b8d;color:#e3b04b;font-weight:600}
 .menu{position:absolute;right:0;top:54px;width:min(300px,calc(100vw - 32px));background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 16px 40px #0003}
 .menu>*{display:flex;align-items:center;gap:12px;padding:16px 20px;border-top:1px solid var(--line)}
 .menu>:first-child{border:0}
