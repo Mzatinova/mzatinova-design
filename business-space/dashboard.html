@@ -29,7 +29,11 @@ header input{flex:1;max-width:360px;min-width:0;height:42px;border:1px solid var
 .user summary{list-style:none;width:42px;height:42px;border-radius:50%;background:var(--green);color:var(--gold);display:grid;place-items:center;font-weight:600;cursor:pointer}
 .user summary::-webkit-details-marker{display:none}
 .user div{position:absolute;right:0;top:50px;width:180px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px}
-.user a{display:block;padding:8px 12px}
+.user a{display:block;padding:8px 12px;border-radius:8px}
+.user a:hover{background:var(--cream)}
+.user a.out{border-top:1px solid var(--line);border-radius:0;margin-top:4px;color:#8a3b12;font-weight:600}
+.user summary::after{content:"▾";position:absolute;right:-4px;bottom:-4px;width:17px;height:17px;border-radius:50%;background:var(--gold);color:var(--ink);font-size:11px;line-height:17px;text-align:center}
+.user summary{position:relative}
 main{padding:28px;max-width:1100px}
 h1{font-size:30px}
 .lead{color:var(--mut);margin:6px 0 24px}
@@ -65,8 +69,8 @@ h2{font-size:20px;margin-bottom:8px}
   <a href="my-services.html">My services</a>
    <a href="api-keys.html">API Keys</a>
   <a href="billing.html">Billing</a>
-  <a href="#">Teams</a>
-  <a href="#">Support</a>
+<a href="teams.html">Teams</a>
+<a href="support.html">Support</a>
 </aside>
 <div class="shade" id="shade"></div>
 
@@ -76,7 +80,7 @@ h2{font-size:20px;margin-bottom:8px}
     <input type="search" placeholder="Search services" aria-label="Search services">
     <details class="user">
       <summary aria-label="Account">M</summary>
-      <div><a href="#">My profile</a><a href="#">Settings</a><a href="login.html">Log out</a></div>
+     <div><a href="#">My profile</a><a href="#">Settings</a><a class="out" href="index.html">Log out</a></div>
     </details>
   </header>
 
@@ -95,7 +99,7 @@ h2{font-size:20px;margin-bottom:8px}
       <section class="box">
         <h2>Get started</h2>
         <div class="row"><div>Subscribe to a service<span>Payments, SMS, email or storage</span></div><a class="btn" href="#">Browse services</a></div>
-        <div class="row"><div>Invite your team<span>Add users and set permissions</span></div><a class="btn" href="#">Invite</a></div>
+        <div class="row"><div>Invite your team<span>Add users and set permissions</span></div><a class="btn" href="teams.html">Invite</a></div>
         <div class="row"><div>Create an API key<span>Connect your app to Mzatinova</span></div><a class="btn" href="#">Create key</a></div>
       </section>
       <section class="box">
@@ -114,6 +118,9 @@ function menu(open){
   mb.setAttribute("aria-expanded",open);
 }
 mb.onclick=()=>menu(!document.body.classList.contains("open"));
+const um=document.querySelector(".user");
+document.addEventListener("click",e=>{if(!um.contains(e.target))um.open=false});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")um.open=false});
 document.getElementById("shade").onclick=()=>menu(false);
 document.querySelectorAll(".side a").forEach(a=>a.addEventListener("click",()=>menu(false)));
 </script>
