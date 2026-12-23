@@ -49,8 +49,9 @@ box.innerHTML=
  '<button type="button" class="ico" id="theme" aria-label="Light or dark">'+icon('<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>')+'</button>'+
  '<span class="dot" title="Status"></span>'+
  '<details class="acct"><summary class="wm" aria-label="Account">WM</summary><div class="menu">'+
- '<div><span class="wm">WM</span><span><b>Wadi Mkweza</b><small>ID: 0000000</small></span><a class="gear" href="settings.html" aria-label="Settings">'+icon('<circle cx="12" cy="12" r="3"/><path d="M8 3h8l5 9-5 9H8l-5-9z"/>')+'</a></div>'+
+ '<div><span class="wm">WM</span><span><b>Wadi Mkweza</b><small>ID: 0000000</small></span></div>'+
  '<a href="profile.html">My profile</a>'+
+ '<a href="settings.html">'+icon('<circle cx="12" cy="12" r="3"/><path d="M8 3h8l5 9-5 9H8l-5-9z"/>')+'Settings</a>'+
  '<button type="button" class="tm" role="switch">'+test+'</button>'+
  '<a class="out" href="index.html">'+icon('<path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4M10 12h10M16 8l4 4-4 4"/>')+'Sign out</a>'+
  '</div></details>';
