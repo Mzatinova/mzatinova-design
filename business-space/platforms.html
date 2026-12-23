@@ -89,22 +89,25 @@ h2{font-size:20px;margin-bottom:8px}
     </details>
   </header>
 
-  <main>
-    <h1>My platforms</h1>
-    <p class="lead">Manage your plans and open the platforms you use.</p>
-    <section class="box">
-      <h2>Subscribed</h2>
-      <div class="row"><div class="who">EduSpace<span>School plan, 25 users, renews 1 February 2027 (example)</span></div><span class="tag">Active</span><button type="button" class="btn">Open</button></div>
-    </section>
-    <section class="box">
-      <h2>More platforms</h2>
-      <div class="row"><div class="who">HealthSpace<span>Care, closer to everyone</span></div><button type="button" class="btn line">View plans</button></div>
-<div class="row"><div class="who">AgriSpace<span>Smarter farming, together</span></div><button type="button" class="btn line">View plans</button></div>
-<div class="row"><div class="who">CloudSpace<span>Cloud power for builders</span></div><button type="button" class="btn line">View plans</button></div>
-<div class="row"><div class="who">TradeSpace<span>Buy, sell and trade online</span></div><button type="button" class="btn line">View plans</button></div>
-<div class="row"><div class="who">GovSpace<span>Digital public services</span></div><button type="button" class="btn line">View plans</button></div>
-<div class="row"><div class="who">SocialSpace<span>Where communities connect</span></div><button type="button" class="btn line">View plans</button></div>
-    </section>
+<main>
+    <h1>Platforms</h1>
+    <p class="lead">Open a platform and subscribe to the products you need.</p>
+
+    <details class="box" open>
+      <summary><b>EduSpace</b>: Learn, read and connect</summary>
+      <div class="row"><div class="who">Textbooks<span>Books by class and subject</span></div><button type="button" class="btn sub">Subscribe</button></div>
+      <div class="row"><div class="who">Pamphlets<span>Short revision guides</span></div><button type="button" class="btn sub">Subscribe</button></div>
+      <div class="row"><div class="who">Schemes of work<span>Teaching plans by term</span></div><button type="button" class="btn sub">Subscribe</button></div>
+      <div class="row"><div class="who">Syllabus<span>Official subject outlines</span></div><button type="button" class="btn sub">Subscribe</button></div>
+      <div class="row"><div class="who">Past papers<span>Exam practice</span></div><button type="button" class="btn sub">Subscribe</button></div>
+    </details>
+
+    <details class="box" style="margin-top:20px"><summary><b>HealthSpace</b>: Care, closer to everyone</summary></details>
+    <details class="box" style="margin-top:20px"><summary><b>AgriSpace</b>: Smarter farming, together</summary></details>
+    <details class="box" style="margin-top:20px"><summary><b>CloudSpace</b>: Cloud power for builders</summary></details>
+    <details class="box" style="margin-top:20px"><summary><b>TradeSpace</b>: Buy, sell and trade online</summary></details>
+    <details class="box" style="margin-top:20px"><summary><b>GovSpace</b>: Digital public services</summary></details>
+    <details class="box" style="margin-top:20px"><summary><b>SocialSpace</b>: Where communities connect</summary></details>
   </main>
 </div>
 
@@ -118,6 +121,9 @@ function menu(open){
 mb.onclick=()=>menu(!document.body.classList.contains("open"));
 document.getElementById("shade").onclick=()=>menu(false);
 document.querySelectorAll(".side a").forEach(a=>a.addEventListener("click",()=>menu(false)));
+</script>
+<script>
+document.querySelectorAll(".sub").forEach(b=>b.onclick=()=>{b.textContent=b.textContent==="Subscribe"?"Subscribed":"Subscribe"});
 </script>
 <script src="header.js"></script>
 <script src="sidebar.js"></script>
