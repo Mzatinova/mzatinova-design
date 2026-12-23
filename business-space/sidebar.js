@@ -19,16 +19,9 @@
   }
   draw();
   if(here!=="my-services.html")return;
-  document.querySelectorAll("main .row a.btn").forEach(b=>{
+   document.querySelectorAll("main .row a.btn").forEach(b=>{
     const name=b.parentElement.querySelector("div").firstChild.textContent.trim();
-    const label=()=>b.textContent=subs.includes(name)?"Unsubscribe":"Subscribe";
-    label();
-    b.addEventListener("click",e=>{
-      e.preventDefault();
-      subs=subs.includes(name)?subs.filter(n=>n!==name):subs.concat(name);
-      try{localStorage.setItem("subs",JSON.stringify(subs))}catch(err){}
-      label();
-      draw();
-    });
+    b.textContent=subs.includes(name)?"Manage":"View plans";
+    b.href="service.html?s="+encodeURIComponent(name);
   });
 })();
