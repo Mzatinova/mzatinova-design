@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EduSpace | Mzatinova</title>
+<link rel="icon" type="image/png" href="mzatinova-logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#fbfaf5;--ink:#1d2150;--main:#3b3a98;--acc:#ffd84d;--on:#fff;--r:6px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Fraunces",sans-serif}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.w{max-width:1120px;margin:auto;padding:0 24px}
+header{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+header .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:22px}
+nav{display:flex;gap:28px;font-weight:600;font-size:15px}
+nav a{border-bottom:3px solid transparent;padding:4px 0}nav a:hover{border-color:var(--acc)}
+.top{background:linear-gradient(160deg,color-mix(in srgb,var(--main) 14%,var(--bg)),var(--bg) 70%)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:96px}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.04;letter-spacing:-.02em;margin:0 0 20px}
+.lead{font-size:20px;max-width:30em;margin:0 0 32px;opacity:.85}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;background:var(--main);color:var(--on);border:2px solid var(--main);border-radius:var(--r);padding:12px 26px;font-weight:700}
+.btn:hover{filter:brightness(1.1)}
+.btn.alt{background:transparent;color:var(--ink);border-color:color-mix(in srgb,var(--ink) 30%,transparent)}
+.stage{position:relative;padding:0}
+.art{height:400px;border-radius:var(--r)}
+.panel{position:absolute;left:0;bottom:0;width:min(280px,85%);margin:0;padding:8px 18px;list-style:none;background:var(--bg);border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);border-radius:var(--r);box-shadow:0 24px 48px -20px rgba(0,0,0,.4)}
+.panel li{display:flex;gap:12px;padding:10px 0;font-weight:600}.panel li+li{border-top:1px solid color-mix(in srgb,var(--ink) 10%,transparent)}
+section.sec{padding:88px 0}
+h2{font-size:clamp(30px,4vw,42px);line-height:1.15;margin:0 0 14px}
+.intro{max-width:36em;margin:0 0 40px;opacity:.8}
+.list{display:flex;flex-wrap:wrap;gap:20px}
+.card{flex:1 1 300px;background:color-mix(in srgb,var(--ink) 3%,var(--bg));border:1px solid color-mix(in srgb,var(--ink) 12%,transparent);border-radius:var(--r);padding:30px}
+.ico{display:grid;place-items:center;width:56px;height:56px;margin-bottom:20px;font-size:28px;border-radius:var(--r);background:color-mix(in srgb,var(--acc) 30%,var(--bg))}
+.card h3{margin:0 0 6px;font-size:22px;color:var(--main)}.card p{margin:0}
+.soon{display:inline-block;margin-top:16px;font-size:13px;font-weight:600;border:1px solid var(--acc);border-radius:99px;padding:2px 12px}
+.band{background:color-mix(in srgb,var(--main) 8%,var(--bg))}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;border-top:4px solid var(--acc);padding-top:18px}
+.steps li:before{content:counter(s);display:block;font-size:40px;font-weight:700;color:var(--main);line-height:1.2}
+.steps b{display:block;font-size:20px}
+.contact{background:color-mix(in srgb,var(--main) 28%,#050a12);color:#fff}
+.contact .cols{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.contact address{font-style:normal;border-left:4px solid var(--acc);padding-left:24px}
+.contact .btn{background:var(--acc);border-color:var(--acc);color:#14100a}
+@media(max-width:800px){.hero,.contact .cols,.steps{grid-template-columns:1fr}.hero{padding-top:40px;padding-bottom:64px}.art{height:300px}section.sec{padding:60px 0}}
+@media(max-width:600px){nav{width:100%;justify-content:space-between;gap:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.art{border-radius:var(--r);background:repeating-linear-gradient(#fff 0 33px,#b9c4ea 33px 34px);border-left:6px solid #e06a6a}
+footer{background:#3b3a98;color:#f3efe4;padding:72px 0 36px;font-size:16px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer .logo{font-size:30px}footer .logo img{background:#fff;border-radius:6px;padding:4px;width:64px;height:54px;object-fit:contain}
+.social{display:flex;gap:24px;margin-top:28px;font-size:34px}
+footer h4{margin:0 0 18px;font-size:18px;color:color-mix(in srgb,var(--acc) 60%,#fff)}
+footer ul{list-style:none;margin:0;padding:0}footer li{margin-bottom:12px}
+footer a:hover{text-decoration:underline}
+.copy{border-top:1px solid rgba(255,255,255,.2);margin-top:48px;padding-top:32px;text-align:center}
+@media(max-width:800px){.foot{grid-template-columns:1fr 1fr}.foot>div{grid-column:1/-1}}
+.btn{font-family:inherit;font-size:inherit;cursor:pointer}
+.field{display:block;width:100%;margin:6px 0 14px;padding:12px 14px;font:inherit;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);border-radius:var(--r);background:#fff;color:var(--ink)}
+dialog{width:min(460px,92%);border:0;border-top:4px solid var(--acc);border-radius:var(--r);padding:28px;color:var(--ink);background:var(--bg)}
+dialog::backdrop{background:rgba(10,12,40,.6)}
+.find{background:var(--main);color:#fff;padding:10px 0}
+.find .w{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 16px;font-weight:600}
+.find .field{max-width:460px;margin:0;padding:8px 14px;border:0}
+.hero{padding-top:32px;padding-bottom:40px}
+.stage img{display:block;max-height:calc(100vh - 230px);min-height:260px}
+.squares{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.sq{aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px}
+.app{width:80px;height:80px;margin-bottom:14px}
+.sq[hidden]{display:none}.sq:hover{border-color:var(--main)}
+.go{margin-top:14px;font-weight:700;color:var(--main);border-bottom:3px solid var(--acc)}
+@media(max-width:800px){.squares{grid-template-columns:1fr 1fr}}
+nav{position:relative;gap:6px;padding:5px;border:1px solid color-mix(in srgb,var(--ink) 12%,transparent);border-radius:99px}
+nav a{position:relative;z-index:1;border:0;border-radius:99px;padding:5px 16px;transition:color .2s,background .2s}
+nav a:hover{background:color-mix(in srgb,var(--main) 8%,transparent)}
+nav a.on{color:var(--main);background:transparent}
+.pill{position:absolute;top:0;left:0;width:0;border-radius:99px;pointer-events:none;background:linear-gradient(135deg,color-mix(in srgb,var(--main) 16%,transparent),color-mix(in srgb,var(--acc) 35%,transparent));border:1px solid color-mix(in srgb,var(--main) 45%,transparent);box-shadow:0 0 20px color-mix(in srgb,var(--acc) 55%,transparent);transition:all .5s cubic-bezier(.34,1.35,.5,1)}
+.pill::after{content:"";position:absolute;left:50%;bottom:-5px;width:20px;height:3px;border-radius:3px;transform:translateX(-50%);background:var(--main);box-shadow:0 0 10px var(--acc)}
+@media(max-width:600px){nav a{padding:5px 10px;font-size:14px}}
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+<header><div class="w">
+  <a class="logo" href="#home"><img src="mzatinova-logo.png" alt="" width="34" height="34">EduSpace</a>
+  <nav><a href="#home">Home</a><a href="#about">About</a><a href="#products">Products</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+  <div class="find"><div class="w"><label for="school">Find your school</label><input id="school" class="field" type="search" placeholder="Type your school’s name..."></div></div>
+  <div class="top" id="home"><div class="w hero">
+    <div><h1>Your space for education.</h1><p class="lead">A space for learners, teachers, parents and schools to grow together.</p><div class="btns"><button class="btn" type="button" onclick="setup.showModal()">Set up your school</button><a class="btn alt" href="#contact">Contact us</a></div></div>
+   <div class="stage" aria-hidden="true"><img src="eduspace-icon.png" alt="" style="display:block;margin:auto;width:min(340px,75%);min-height:0"></div>
+  </div></div>
+  <section id="products" class="sec"><div class="w">
+    <h2>Our products</h2>
+    <input class="field" style="max-width:360px;margin-bottom:28px" type="search" placeholder="Search products..." aria-label="Search products" oninput="for(const c of document.querySelectorAll('.sq'))c.hidden=!c.textContent.toLowerCase().includes(this.value.trim().toLowerCase())">
+    <div class="squares">
+      <a class="card sq" href="https://portal.edu.mzatinova.com" target="_blank" rel="noopener"><img class="app" src="portal-logo.png" alt=""><h3>Portal</h3><p>Your school in one place</p><span class="go">Open Portal →</span></a>
+      <a class="card sq" href="https://learn.edu.mzatinova.com" target="_blank" rel="noopener"><img class="app" src="learn-logo.png" alt=""><h3>Learn</h3><p>Lessons for everyone</p><span class="go">Explore Learn →</span></a>
+      <a class="card sq" href="https://connect.edu.mzatinova.com" target="_blank" rel="noopener"><img class="app" src="connect-logo.png" alt=""><h3>Connect</h3><p>Learning together</p><span class="go">Explore Connect →</span></a>
+      <a class="card sq" href="https://library.edu.mzatinova.com" target="_blank" rel="noopener"><img class="app" src="library-logo.png" alt=""><h3>Library</h3><p>Books and resources</p><span class="go">Visit Library →</span></a>
+    </div>
+  </div></section>
+  <section id="about" class="sec band"><div class="w">
+    <h2>About EduSpace</h2>
+    <p class="intro">EduSpace is Mzatinova’s education platform. It brings school management, learning, tutoring and library resources together, so schools can run smoothly, teachers can focus on teaching, parents can follow their children’s progress and learners can study at their own pace.</p>
+    <ol class="steps">
+      <li><b>Explore</b>Look through the EduSpace products above.</li>
+      <li><b>Ask us</b>Call or email with your questions.</li>
+      <li><b>Get started</b>Our team will guide you on the next step.</li>
+    </ol>
+  </div></section>
+  <section id="contact" class="sec contact"><div class="w cols">
+    <div><h2>Contact us</h2><p class="intro">Have a question about EduSpace? Talk to our team.</p><a class="btn" href="mailto:hello@mzatinova.com?subject=EduSpace%20enquiry">Email us</a></div>
+    <address>Phone<br><a href="tel:+265888447122">+265 888 447 122</a><br><br>Email<br><a href="mailto:hello@mzatinova.com">hello@mzatinova.com</a><br><br>Location<br>Mzuzu, Malawi</address>
+  </div></section>
+</main>
+<footer><div class="w">
+  <div class="foot">
+    <div><a class="logo" href="https://design-main.mzatinova.com"><img src="mzatinova-logo.png" alt="">Mzatinova</a><div class="social"><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a><a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></div></div>
+    <section><h4>Platforms</h4><ul><li><a href="eduspace.html">EduSpace</a></li><li><a href="healthspace.html">HealthSpace</a></li><li><a href="agrispace.html">AgriSpace</a></li><li><a href="socialspace.html">SocialSpace</a></li></ul></section>
+    <section><h4>Services</h4><ul><li><a href="#">Business Space</a></li><li><a href="#">AI &amp; Research</a></li><li><a href="#">Software Development</a></li><li><a href="#">Security &amp; Cybersecurity</a></li></ul></section>
+    <section><h4>Company</h4><ul><li><a href="#">About</a></li><li><a href="#">Careers</a></li><li><a href="#">Educators</a></li><li><a href="#">Researchers</a></li><li><a href="#">Developers</a></li><li><a href="#contact">Contact</a></li></ul></section>
+  </div>
+  <div class="copy">&copy; 2026 Mzatinova Limited. All rights reserved.</div>
+</div></footer>
+<dialog id="setup"><h3>Setup your school</h3>
+<form onsubmit="event.preventDefault();this.querySelector('output').textContent='Preview only: nothing has been sent.'">
+<label>Module<select class="field"><option>EduSpace Portal</option><option>EduSpace Learn</option></select></label>
+<label>School name<input class="field" required></label>
+<label>Contact person<input class="field" required></label>
+<label>WhatsApp number<input class="field" type="tel" required></label>
+<label>Email address<input class="field" type="email"></label>
+<label>Student population<select class="field"><option>Under 200</option><option>200 to 500</option><option>500 to 1,000</option><option>More than 1,000</option></select></label>
+<div class="btns"><button class="btn">Submit request</button><button class="btn alt" type="button" onclick="setup.close()">Close</button></div>
+<p><output></output></p></form></dialog>
+<script>
+(function(){
+  const nav=document.querySelector("header nav"),links=[...nav.querySelectorAll("a")];
+  const pill=document.createElement("span");pill.className="pill";nav.prepend(pill);
+  function move(){
+    let cur=links[0],best=-Infinity;
+    links.forEach(a=>{
+      const top=document.querySelector(a.getAttribute("href")).getBoundingClientRect().top;
+      if(top<=innerHeight*.45&&top>best){best=top;cur=a}
+    });
+    links.forEach(a=>a.classList.toggle("on",a===cur));
+    pill.style.left=cur.offsetLeft+"px";pill.style.top=cur.offsetTop+"px";
+    pill.style.width=cur.offsetWidth+"px";pill.style.height=cur.offsetHeight+"px";
+  }
+  addEventListener("scroll",move,{passive:true});
+  addEventListener("resize",move);
+  addEventListener("load",move);
+  move();
+})();
+</script>
+</body>
+</html>
